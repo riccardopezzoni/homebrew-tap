@@ -6,7 +6,7 @@ class Tokenshed < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/riccardopezzoni/tokenshed/releases/download/v1.0.0/tokenshed-1.0.0-macos-arm64.tar.gz"
-      sha256 "2dff6bb0fc67bbc07fb5800d3bab351cc72286e1a39a71991c4a9651fbc86b24"
+      sha256 "fb20bd6d4b84b11e595cfc5bbe1bb0ccd36c414e9093425a9f4c9c64518aaa12"
     else
       odie "TokenShed currently ships prebuilt CLI archives for Apple Silicon Macs only."
     end
